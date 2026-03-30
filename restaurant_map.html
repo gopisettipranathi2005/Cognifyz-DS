@@ -1,0 +1,2501 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_70b88921746bd6ba7efa2c4a88d71295 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_70b88921746bd6ba7efa2c4a88d71295" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_70b88921746bd6ba7efa2c4a88d71295 = L.map(
+                "map_70b88921746bd6ba7efa2c4a88d71295",
+                {
+                    center: [25.854380700074756, 64.12657446168706],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 5,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_ded2a9d1ade3101a992109599d4f7c51 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_ded2a9d1ade3101a992109599d4f7c51.addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+            var marker_294bd175e23088bbaadcc794b0cba8d6 = L.marker(
+                [14.565443, 121.027535],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_10cea1faf3eaf7e07ad8bf5c5d14019a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6057b9493e042fe6a1b0fbdfde5e04d = $(`<div id="html_e6057b9493e042fe6a1b0fbdfde5e04d" style="width: 100.0%; height: 100.0%;">Le Petit Souffle | Rating: 4.8</div>`)[0];
+                popup_10cea1faf3eaf7e07ad8bf5c5d14019a.setContent(html_e6057b9493e042fe6a1b0fbdfde5e04d);
+            
+        
+
+        marker_294bd175e23088bbaadcc794b0cba8d6.bindPopup(popup_10cea1faf3eaf7e07ad8bf5c5d14019a)
+        ;
+
+        
+    
+    
+            var marker_12029af432b25a8f0ad73f3a07b771fd = L.marker(
+                [14.553708, 121.014101],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_0a785af940a3427abc4bcf08050741ac = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eefc404c9dd6e144f5408c6b9ce752c0 = $(`<div id="html_eefc404c9dd6e144f5408c6b9ce752c0" style="width: 100.0%; height: 100.0%;">Izakaya Kikufuji | Rating: 4.5</div>`)[0];
+                popup_0a785af940a3427abc4bcf08050741ac.setContent(html_eefc404c9dd6e144f5408c6b9ce752c0);
+            
+        
+
+        marker_12029af432b25a8f0ad73f3a07b771fd.bindPopup(popup_0a785af940a3427abc4bcf08050741ac)
+        ;
+
+        
+    
+    
+            var marker_43b35f84331c1d04984cedcc506162d3 = L.marker(
+                [14.581404, 121.056831],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ad2bf0943e79a662c083041c842a67cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5befe51bcf1dd66003f33487af58ad4 = $(`<div id="html_e5befe51bcf1dd66003f33487af58ad4" style="width: 100.0%; height: 100.0%;">Heat - Edsa Shangri-La | Rating: 4.4</div>`)[0];
+                popup_ad2bf0943e79a662c083041c842a67cb.setContent(html_e5befe51bcf1dd66003f33487af58ad4);
+            
+        
+
+        marker_43b35f84331c1d04984cedcc506162d3.bindPopup(popup_ad2bf0943e79a662c083041c842a67cb)
+        ;
+
+        
+    
+    
+            var marker_d1f924179fa857b951601b6d82112c5b = L.marker(
+                [14.585318, 121.056475],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_3b5b8a677a34447de76912528bb3783f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07e89a3e322309aeecd5c7712ab4883a = $(`<div id="html_07e89a3e322309aeecd5c7712ab4883a" style="width: 100.0%; height: 100.0%;">Ooma | Rating: 4.9</div>`)[0];
+                popup_3b5b8a677a34447de76912528bb3783f.setContent(html_07e89a3e322309aeecd5c7712ab4883a);
+            
+        
+
+        marker_d1f924179fa857b951601b6d82112c5b.bindPopup(popup_3b5b8a677a34447de76912528bb3783f)
+        ;
+
+        
+    
+    
+            var marker_b56b69a1802d2990082513364ff12f25 = L.marker(
+                [14.58445, 121.057508],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e1438f4d8f716952df081df9db914508 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c666413a026e8224039e9cce2ca1e6b = $(`<div id="html_2c666413a026e8224039e9cce2ca1e6b" style="width: 100.0%; height: 100.0%;">Sambo Kojin | Rating: 4.8</div>`)[0];
+                popup_e1438f4d8f716952df081df9db914508.setContent(html_2c666413a026e8224039e9cce2ca1e6b);
+            
+        
+
+        marker_b56b69a1802d2990082513364ff12f25.bindPopup(popup_e1438f4d8f716952df081df9db914508)
+        ;
+
+        
+    
+    
+            var marker_581a45266565cdef8ade811210d1e6dd = L.marker(
+                [14.583764, 121.056314],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_289286a59f61a956cf8da8ef9c5a7135 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9b1ba2d9b52ef0c12e186f3c5648f9b = $(`<div id="html_b9b1ba2d9b52ef0c12e186f3c5648f9b" style="width: 100.0%; height: 100.0%;">Din Tai Fung | Rating: 4.4</div>`)[0];
+                popup_289286a59f61a956cf8da8ef9c5a7135.setContent(html_b9b1ba2d9b52ef0c12e186f3c5648f9b);
+            
+        
+
+        marker_581a45266565cdef8ade811210d1e6dd.bindPopup(popup_289286a59f61a956cf8da8ef9c5a7135)
+        ;
+
+        
+    
+    
+            var marker_54a14db8d6373cc8063fbfc56a48c975 = L.marker(
+                [14.53133333, 120.9796667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_aba6d8d969117cf56464c39034b3c663 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8616438cd5aaa3e2f35b9014e28247c5 = $(`<div id="html_8616438cd5aaa3e2f35b9014e28247c5" style="width: 100.0%; height: 100.0%;">Buffet 101 | Rating: 4.0</div>`)[0];
+                popup_aba6d8d969117cf56464c39034b3c663.setContent(html_8616438cd5aaa3e2f35b9014e28247c5);
+            
+        
+
+        marker_54a14db8d6373cc8063fbfc56a48c975.bindPopup(popup_aba6d8d969117cf56464c39034b3c663)
+        ;
+
+        
+    
+    
+            var marker_d863251e6ccdd1f34412fe8da0cb3322 = L.marker(
+                [14.54, 120.9793333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e875229ffe622933873785c598209bf3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cafc895002e9d52a73312b9bb0225891 = $(`<div id="html_cafc895002e9d52a73312b9bb0225891" style="width: 100.0%; height: 100.0%;">Vikings | Rating: 4.2</div>`)[0];
+                popup_e875229ffe622933873785c598209bf3.setContent(html_cafc895002e9d52a73312b9bb0225891);
+            
+        
+
+        marker_d863251e6ccdd1f34412fe8da0cb3322.bindPopup(popup_e875229ffe622933873785c598209bf3)
+        ;
+
+        
+    
+    
+            var marker_54a59bf6b6a2c8b980b54dec5d083589 = L.marker(
+                [14.55299, 120.98009],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_03b5745f619f8cad2f29bb433daf6157 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a972a1bbd778badecc3e64ce137944d = $(`<div id="html_4a972a1bbd778badecc3e64ce137944d" style="width: 100.0%; height: 100.0%;">Spiral - Sofitel Philippine Plaza Manila | Rating: 4.9</div>`)[0];
+                popup_03b5745f619f8cad2f29bb433daf6157.setContent(html_4a972a1bbd778badecc3e64ce137944d);
+            
+        
+
+        marker_54a59bf6b6a2c8b980b54dec5d083589.bindPopup(popup_03b5745f619f8cad2f29bb433daf6157)
+        ;
+
+        
+    
+    
+            var marker_298ac8d79826e0f458176cb8b6d64822 = L.marker(
+                [14.572041, 121.056532],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_79dd428574521d7803dc6b471123130e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_566845160ba13e6d989451f199f9d5dc = $(`<div id="html_566845160ba13e6d989451f199f9d5dc" style="width: 100.0%; height: 100.0%;">Locavore | Rating: 4.8</div>`)[0];
+                popup_79dd428574521d7803dc6b471123130e.setContent(html_566845160ba13e6d989451f199f9d5dc);
+            
+        
+
+        marker_298ac8d79826e0f458176cb8b6d64822.bindPopup(popup_79dd428574521d7803dc6b471123130e)
+        ;
+
+        
+    
+    
+            var marker_3eddcbab289dccc095e806f1435a6349 = L.marker(
+                [14.567689, 121.057916],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_fab365db622c873cb7ddb48e5e782573 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d9fe4f2fa6ea989f33c301863ec248ca = $(`<div id="html_d9fe4f2fa6ea989f33c301863ec248ca" style="width: 100.0%; height: 100.0%;">Silantro Fil-Mex | Rating: 4.9</div>`)[0];
+                popup_fab365db622c873cb7ddb48e5e782573.setContent(html_d9fe4f2fa6ea989f33c301863ec248ca);
+            
+        
+
+        marker_3eddcbab289dccc095e806f1435a6349.bindPopup(popup_fab365db622c873cb7ddb48e5e782573)
+        ;
+
+        
+    
+    
+            var marker_8c27355730452f13de1472fcf86faeed = L.marker(
+                [14.570849, 121.06082],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_bf1fa4195afcc9f08ada27cdcdf046ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_04102a9f6af487da8983ee30ec39bd3b = $(`<div id="html_04102a9f6af487da8983ee30ec39bd3b" style="width: 100.0%; height: 100.0%;">Mad Mark's Creamery & Good Eats | Rating: 4.2</div>`)[0];
+                popup_bf1fa4195afcc9f08ada27cdcdf046ca.setContent(html_04102a9f6af487da8983ee30ec39bd3b);
+            
+        
+
+        marker_8c27355730452f13de1472fcf86faeed.bindPopup(popup_bf1fa4195afcc9f08ada27cdcdf046ca)
+        ;
+
+        
+    
+    
+            var marker_5602cd19128e1d01aee21028deec9150 = L.marker(
+                [14.649503, 121.075419],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_a85020951d562e2c8fa580bf133bc5f6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_aa0723d5c38c1925a811b2582a05200b = $(`<div id="html_aa0723d5c38c1925a811b2582a05200b" style="width: 100.0%; height: 100.0%;">Silantro Fil-Mex | Rating: 4.8</div>`)[0];
+                popup_a85020951d562e2c8fa580bf133bc5f6.setContent(html_aa0723d5c38c1925a811b2582a05200b);
+            
+        
+
+        marker_5602cd19128e1d01aee21028deec9150.bindPopup(popup_a85020951d562e2c8fa580bf133bc5f6)
+        ;
+
+        
+    
+    
+            var marker_315b63319bb535ce4ca650190d84053b = L.marker(
+                [14.59345, 121.0335917],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_a74150b3eee0480dab252a43063d2c6a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6d1645a89a0bdf40e71f2d153769f296 = $(`<div id="html_6d1645a89a0bdf40e71f2d153769f296" style="width: 100.0%; height: 100.0%;">Guevarra's | Rating: 4.2</div>`)[0];
+                popup_a74150b3eee0480dab252a43063d2c6a.setContent(html_6d1645a89a0bdf40e71f2d153769f296);
+            
+        
+
+        marker_315b63319bb535ce4ca650190d84053b.bindPopup(popup_a74150b3eee0480dab252a43063d2c6a)
+        ;
+
+        
+    
+    
+            var marker_5a4b0361a70354840ed5e47388c07db9 = L.marker(
+                [14.59889, 121.03811],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_300a1f55259642e4c0675d67147ad042 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f824fd86567d0fa172fde41fb898f976 = $(`<div id="html_f824fd86567d0fa172fde41fb898f976" style="width: 100.0%; height: 100.0%;">Sodam Korean Restaurant | Rating: 4.3</div>`)[0];
+                popup_300a1f55259642e4c0675d67147ad042.setContent(html_f824fd86567d0fa172fde41fb898f976);
+            
+        
+
+        marker_5a4b0361a70354840ed5e47388c07db9.bindPopup(popup_300a1f55259642e4c0675d67147ad042)
+        ;
+
+        
+    
+    
+            var marker_4f5f377235a40cee76d9dcb6fa95df03 = L.marker(
+                [14.237082, 121.05704],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_3d623f687b62037726cb7ea55b77912f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_52f5a9bb45b418f65fd37313a2c16e28 = $(`<div id="html_52f5a9bb45b418f65fd37313a2c16e28" style="width: 100.0%; height: 100.0%;">Cafe Arabelle | Rating: 3.6</div>`)[0];
+                popup_3d623f687b62037726cb7ea55b77912f.setContent(html_52f5a9bb45b418f65fd37313a2c16e28);
+            
+        
+
+        marker_4f5f377235a40cee76d9dcb6fa95df03.bindPopup(popup_3d623f687b62037726cb7ea55b77912f)
+        ;
+
+        
+    
+    
+            var marker_3c82444c872aa87fda99a6efdb7b62de = L.marker(
+                [14.23767897, 121.0565874],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_018706662747a50e93908841d3fb3db0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_08ffb47949eed5dc200f921f42cfe01a = $(`<div id="html_08ffb47949eed5dc200f921f42cfe01a" style="width: 100.0%; height: 100.0%;">Nonna's Pasta & Pizzeria | Rating: 4.0</div>`)[0];
+                popup_018706662747a50e93908841d3fb3db0.setContent(html_08ffb47949eed5dc200f921f42cfe01a);
+            
+        
+
+        marker_3c82444c872aa87fda99a6efdb7b62de.bindPopup(popup_018706662747a50e93908841d3fb3db0)
+        ;
+
+        
+    
+    
+            var marker_3a71e6dccff0b0cd11be63aff118d1fa = L.marker(
+                [14.101834, 120.951589],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_914a142c233c17c20f8d012952b0ce1c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e1ddc9d36cbd7e2301fb352a5892454c = $(`<div id="html_e1ddc9d36cbd7e2301fb352a5892454c" style="width: 100.0%; height: 100.0%;">Balay Dako | Rating: 4.5</div>`)[0];
+                popup_914a142c233c17c20f8d012952b0ce1c.setContent(html_e1ddc9d36cbd7e2301fb352a5892454c);
+            
+        
+
+        marker_3a71e6dccff0b0cd11be63aff118d1fa.bindPopup(popup_914a142c233c17c20f8d012952b0ce1c)
+        ;
+
+        
+    
+    
+            var marker_7a2a5dba046909b892da23539849f9d7 = L.marker(
+                [14.55436, 121.045878],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_eae51391a9909970433d7d5e44cc6c00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8c11a51c117257c7298841bd86235075 = $(`<div id="html_8c11a51c117257c7298841bd86235075" style="width: 100.0%; height: 100.0%;">Hobing Korean Dessert Cafe | Rating: 4.5</div>`)[0];
+                popup_eae51391a9909970433d7d5e44cc6c00.setContent(html_8c11a51c117257c7298841bd86235075);
+            
+        
+
+        marker_7a2a5dba046909b892da23539849f9d7.bindPopup(popup_eae51391a9909970433d7d5e44cc6c00)
+        ;
+
+        
+    
+    
+            var marker_86c4cd97dfe13fd473f180fb4f037754 = L.marker(
+                [14.549337, 121.04622],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_f7aee3fd7cd4a4048a8cabb129dcde7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ae9b6d700ba61b78d0dc568ca56aec2 = $(`<div id="html_6ae9b6d700ba61b78d0dc568ca56aec2" style="width: 100.0%; height: 100.0%;">Wildflour Cafe + Bakery | Rating: 4.4</div>`)[0];
+                popup_f7aee3fd7cd4a4048a8cabb129dcde7a.setContent(html_6ae9b6d700ba61b78d0dc568ca56aec2);
+            
+        
+
+        marker_86c4cd97dfe13fd473f180fb4f037754.bindPopup(popup_f7aee3fd7cd4a4048a8cabb129dcde7a)
+        ;
+
+        
+    
+    
+            var marker_c65e08a1b37ffc58e8fa85a41f132f5e = L.marker(
+                [14.545858, 121.053725],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ae2d7202198f071f5f3edaa630144740 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b915690fd5a108bba2d74fbfbc7be650 = $(`<div id="html_b915690fd5a108bba2d74fbfbc7be650" style="width: 100.0%; height: 100.0%;">NIU by Vikings | Rating: 4.7</div>`)[0];
+                popup_ae2d7202198f071f5f3edaa630144740.setContent(html_b915690fd5a108bba2d74fbfbc7be650);
+            
+        
+
+        marker_c65e08a1b37ffc58e8fa85a41f132f5e.bindPopup(popup_ae2d7202198f071f5f3edaa630144740)
+        ;
+
+        
+    
+    
+            var marker_e49a9444f5c3226ecfa2d9f67a706fb3 = L.marker(
+                [14.54565535, 121.0534998],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ee6836e5b63d07de46a8e397529655e1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_57a420853f102509a05d4cbc6b3c6e5e = $(`<div id="html_57a420853f102509a05d4cbc6b3c6e5e" style="width: 100.0%; height: 100.0%;">The Food Hall by Todd English | Rating: 4.5</div>`)[0];
+                popup_ee6836e5b63d07de46a8e397529655e1.setContent(html_57a420853f102509a05d4cbc6b3c6e5e);
+            
+        
+
+        marker_e49a9444f5c3226ecfa2d9f67a706fb3.bindPopup(popup_ee6836e5b63d07de46a8e397529655e1)
+        ;
+
+        
+    
+    
+            var marker_3eca45bd6b34e703c39d477df00b992e = L.marker(
+                [-15.76414167, -47.88178889],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_520acfb2f8ca688afe72490f8f389186 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_58fa7618d3a3b0c91ed5df6be80f4bd6 = $(`<div id="html_58fa7618d3a3b0c91ed5df6be80f4bd6" style="width: 100.0%; height: 100.0%;">Chez Michou | Rating: 3.0</div>`)[0];
+                popup_520acfb2f8ca688afe72490f8f389186.setContent(html_58fa7618d3a3b0c91ed5df6be80f4bd6);
+            
+        
+
+        marker_3eca45bd6b34e703c39d477df00b992e.bindPopup(popup_520acfb2f8ca688afe72490f8f389186)
+        ;
+
+        
+    
+    
+            var marker_3de37b430508fef43d8e13ab2c38797e = L.marker(
+                [-15.7775, -47.88266667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_a09fda9d303522275cf42a644509ee00 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82a220d0673ef8c35ff2b142c4d44568 = $(`<div id="html_82a220d0673ef8c35ff2b142c4d44568" style="width: 100.0%; height: 100.0%;">Caf�� Daniel Briand | Rating: 3.8</div>`)[0];
+                popup_a09fda9d303522275cf42a644509ee00.setContent(html_82a220d0673ef8c35ff2b142c4d44568);
+            
+        
+
+        marker_3de37b430508fef43d8e13ab2c38797e.bindPopup(popup_a09fda9d303522275cf42a644509ee00)
+        ;
+
+        
+    
+    
+            var marker_24907bdfcdec937f42781677d4867608 = L.marker(
+                [-15.75747222, -47.88213611],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_85696afcd413880723a5cf6b4a5ce5b5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_387ae83d2ddd1543f313edb7024dd1dc = $(`<div id="html_387ae83d2ddd1543f313edb7024dd1dc" style="width: 100.0%; height: 100.0%;">Casa do Biscoito Mineiro | Rating: 3.7</div>`)[0];
+                popup_85696afcd413880723a5cf6b4a5ce5b5.setContent(html_387ae83d2ddd1543f313edb7024dd1dc);
+            
+        
+
+        marker_24907bdfcdec937f42781677d4867608.bindPopup(popup_85696afcd413880723a5cf6b4a5ce5b5)
+        ;
+
+        
+    
+    
+            var marker_0eef66949747d87379cfcb99aea3fafe = L.marker(
+                [-15.75883333, -47.88816667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_2db918abc388ed26378d23e8fd2c62c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db77fba0f9c50dc2f3e4f017a84ea5a7 = $(`<div id="html_db77fba0f9c50dc2f3e4f017a84ea5a7" style="width: 100.0%; height: 100.0%;">Maori | Rating: 3.8</div>`)[0];
+                popup_2db918abc388ed26378d23e8fd2c62c2.setContent(html_db77fba0f9c50dc2f3e4f017a84ea5a7);
+            
+        
+
+        marker_0eef66949747d87379cfcb99aea3fafe.bindPopup(popup_2db918abc388ed26378d23e8fd2c62c2)
+        ;
+
+        
+    
+    
+            var marker_d57f81a207e7fcdd71f33cce13a826dd = L.marker(
+                [-15.83116667, -47.91566667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_026822bd9a595f6bd565bfa697b8b8cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12864d32b9317a13fbc5d7d594c05aec = $(`<div id="html_12864d32b9317a13fbc5d7d594c05aec" style="width: 100.0%; height: 100.0%;">Pizza �� Bessa | Rating: 3.2</div>`)[0];
+                popup_026822bd9a595f6bd565bfa697b8b8cc.setContent(html_12864d32b9317a13fbc5d7d594c05aec);
+            
+        
+
+        marker_d57f81a207e7fcdd71f33cce13a826dd.bindPopup(popup_026822bd9a595f6bd565bfa697b8b8cc)
+        ;
+
+        
+    
+    
+            var marker_1e2548e98232225181b1af97ad8e70ff = L.marker(
+                [-15.831, -47.91566667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_a186f3d2113fffd628ff0a6b9907c28a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5db7317978c5509714ffe7a6d654304c = $(`<div id="html_5db7317978c5509714ffe7a6d654304c" style="width: 100.0%; height: 100.0%;">Sushi Loko | Rating: 3.1</div>`)[0];
+                popup_a186f3d2113fffd628ff0a6b9907c28a.setContent(html_5db7317978c5509714ffe7a6d654304c);
+            
+        
+
+        marker_1e2548e98232225181b1af97ad8e70ff.bindPopup(popup_a186f3d2113fffd628ff0a6b9907c28a)
+        ;
+
+        
+    
+    
+            var marker_7523b3bb514e3504c1cf870cfb425831 = L.marker(
+                [-15.82, -47.9075],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_864a923e6ae078b046e522ea908d9f0e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53b6cc670605b91cb80eb11ad125d5ef = $(`<div id="html_53b6cc670605b91cb80eb11ad125d5ef" style="width: 100.0%; height: 100.0%;">Beirute | Rating: 3.7</div>`)[0];
+                popup_864a923e6ae078b046e522ea908d9f0e.setContent(html_53b6cc670605b91cb80eb11ad125d5ef);
+            
+        
+
+        marker_7523b3bb514e3504c1cf870cfb425831.bindPopup(popup_864a923e6ae078b046e522ea908d9f0e)
+        ;
+
+        
+    
+    
+            var marker_f0611ca1971bce1195efe355a968ab07 = L.marker(
+                [-15.82733333, -47.91016667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_1bdff7def5d39e12f2801d1bb5f472f8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4f93d5738223c81e87ccee25049f00d = $(`<div id="html_b4f93d5738223c81e87ccee25049f00d" style="width: 100.0%; height: 100.0%;">New Koto | Rating: 3.7</div>`)[0];
+                popup_1bdff7def5d39e12f2801d1bb5f472f8.setContent(html_b4f93d5738223c81e87ccee25049f00d);
+            
+        
+
+        marker_f0611ca1971bce1195efe355a968ab07.bindPopup(popup_1bdff7def5d39e12f2801d1bb5f472f8)
+        ;
+
+        
+    
+    
+            var marker_bc6ca0cff2e2a570cf6f3683aed5bf26 = L.marker(
+                [-15.797, -47.89016667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_97c5eeb223cad8c56e13dd90b24d4dd4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_988629ec2c9c0ea703957990b800a7ff = $(`<div id="html_988629ec2c9c0ea703957990b800a7ff" style="width: 100.0%; height: 100.0%;">Sandubas Caf�� | Rating: 0.0</div>`)[0];
+                popup_97c5eeb223cad8c56e13dd90b24d4dd4.setContent(html_988629ec2c9c0ea703957990b800a7ff);
+            
+        
+
+        marker_bc6ca0cff2e2a570cf6f3683aed5bf26.bindPopup(popup_97c5eeb223cad8c56e13dd90b24d4dd4)
+        ;
+
+        
+    
+    
+            var marker_7cdad39da1d7770cf85bd9851be09ebd = L.marker(
+                [-15.83133333, -47.92366667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_35434b0510aa2c98b2e8f8bdd5bc9534 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4357a72854120c6903fddbb9134d8b77 = $(`<div id="html_4357a72854120c6903fddbb9134d8b77" style="width: 100.0%; height: 100.0%;">Villa Tevere | Rating: 4.1</div>`)[0];
+                popup_35434b0510aa2c98b2e8f8bdd5bc9534.setContent(html_4357a72854120c6903fddbb9134d8b77);
+            
+        
+
+        marker_7cdad39da1d7770cf85bd9851be09ebd.bindPopup(popup_35434b0510aa2c98b2e8f8bdd5bc9534)
+        ;
+
+        
+    
+    
+            var marker_f4eddc375c2685cc79232ab39e491f55 = L.marker(
+                [-15.83716667, -48.019],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ec3e24e4cc5058ab4516b9cf04986886 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_59bf710462c618d98d525e2d5d2a2011 = $(`<div id="html_59bf710462c618d98d525e2d5d2a2011" style="width: 100.0%; height: 100.0%;">Rovereto | Rating: 3.1</div>`)[0];
+                popup_ec3e24e4cc5058ab4516b9cf04986886.setContent(html_59bf710462c618d98d525e2d5d2a2011);
+            
+        
+
+        marker_f4eddc375c2685cc79232ab39e491f55.bindPopup(popup_ec3e24e4cc5058ab4516b9cf04986886)
+        ;
+
+        
+    
+    
+            var marker_c3459165d91fbb0f6440d5e0e5e2cc96 = L.marker(
+                [-15.839775, -48.01909167],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_20f2a5f7508703fb527bcd1943f4c93a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ffa527cb7850a6a55379bb95a6012bd0 = $(`<div id="html_ffa527cb7850a6a55379bb95a6012bd0" style="width: 100.0%; height: 100.0%;">Buena Carne | Rating: 3.6</div>`)[0];
+                popup_20f2a5f7508703fb527bcd1943f4c93a.setContent(html_ffa527cb7850a6a55379bb95a6012bd0);
+            
+        
+
+        marker_c3459165d91fbb0f6440d5e0e5e2cc96.bindPopup(popup_20f2a5f7508703fb527bcd1943f4c93a)
+        ;
+
+        
+    
+    
+            var marker_7e63a2e30fed20f02e60b7bf03a51977 = L.marker(
+                [-15.83483333, -48.01666667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_9ab39330622c6133118176d828c85bb5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26b9a3c6ea5089084fccb34f3fe7766f = $(`<div id="html_26b9a3c6ea5089084fccb34f3fe7766f" style="width: 100.0%; height: 100.0%;">Taco Pep | Rating: 4.3</div>`)[0];
+                popup_9ab39330622c6133118176d828c85bb5.setContent(html_26b9a3c6ea5089084fccb34f3fe7766f);
+            
+        
+
+        marker_7e63a2e30fed20f02e60b7bf03a51977.bindPopup(popup_9ab39330622c6133118176d828c85bb5)
+        ;
+
+        
+    
+    
+            var marker_231148a6699898a961909f2102ce8056 = L.marker(
+                [-15.7865, -47.889],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e1214fedf7b00aa5fa2947a08df05814 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5fc91d9385648502a2a1ef7c2fb88f8 = $(`<div id="html_e5fc91d9385648502a2a1ef7c2fb88f8" style="width: 100.0%; height: 100.0%;">Coco Bambu | Rating: 4.2</div>`)[0];
+                popup_e1214fedf7b00aa5fa2947a08df05814.setContent(html_e5fc91d9385648502a2a1ef7c2fb88f8);
+            
+        
+
+        marker_231148a6699898a961909f2102ce8056.bindPopup(popup_e1214fedf7b00aa5fa2947a08df05814)
+        ;
+
+        
+    
+    
+            var marker_1d41ff19d854bba2137f3b18f57fc1b4 = L.marker(
+                [-15.860621, -47.872359],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_5f8b9a6efe13c72f2b944ed1f3bfc735 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_81f54d6a0176925305a029303f0381ae = $(`<div id="html_81f54d6a0176925305a029303f0381ae" style="width: 100.0%; height: 100.0%;">Tayp�� | Rating: 3.6</div>`)[0];
+                popup_5f8b9a6efe13c72f2b944ed1f3bfc735.setContent(html_81f54d6a0176925305a029303f0381ae);
+            
+        
+
+        marker_1d41ff19d854bba2137f3b18f57fc1b4.bindPopup(popup_5f8b9a6efe13c72f2b944ed1f3bfc735)
+        ;
+
+        
+    
+    
+            var marker_df06d1767a620a0aea518c0d14b26cb8 = L.marker(
+                [-15.83451389, -47.95628333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_1c606aff23c111c19790baf3d946ff37 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3a461cce766d369887f1284fc767b05 = $(`<div id="html_d3a461cce766d369887f1284fc767b05" style="width: 100.0%; height: 100.0%;">Outback Steakhouse | Rating: 4.0</div>`)[0];
+                popup_1c606aff23c111c19790baf3d946ff37.setContent(html_d3a461cce766d369887f1284fc767b05);
+            
+        
+
+        marker_df06d1767a620a0aea518c0d14b26cb8.bindPopup(popup_1c606aff23c111c19790baf3d946ff37)
+        ;
+
+        
+    
+    
+            var marker_ca119946cd06a856e490333bc36c36f3 = L.marker(
+                [-15.82566667, -47.87283333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e56f37e8f51248b04a760cc65da74ff9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1f86478651e92e33935c6195f0479ce = $(`<div id="html_d1f86478651e92e33935c6195f0479ce" style="width: 100.0%; height: 100.0%;">Manzu�� | Rating: 3.2</div>`)[0];
+                popup_e56f37e8f51248b04a760cc65da74ff9.setContent(html_d1f86478651e92e33935c6195f0479ce);
+            
+        
+
+        marker_ca119946cd06a856e490333bc36c36f3.bindPopup(popup_e56f37e8f51248b04a760cc65da74ff9)
+        ;
+
+        
+    
+    
+            var marker_05257ababa68c3f8ec794bfdd46461cf = L.marker(
+                [-15.819, -47.8685],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e496315b7454f603b7f07768ad0fa1c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_515e5f6b806dfdd1798eb3f1051210c8 = $(`<div id="html_515e5f6b806dfdd1798eb3f1051210c8" style="width: 100.0%; height: 100.0%;">Coco Bambu | Rating: 4.9</div>`)[0];
+                popup_e496315b7454f603b7f07768ad0fa1c7.setContent(html_515e5f6b806dfdd1798eb3f1051210c8);
+            
+        
+
+        marker_05257ababa68c3f8ec794bfdd46461cf.bindPopup(popup_e496315b7454f603b7f07768ad0fa1c7)
+        ;
+
+        
+    
+    
+            var marker_537e3f069d28b636ce256c7057951eeb = L.marker(
+                [-15.720118, -47.885812],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_9615385d726e8f28eccb16546b2ccf3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4876f36245bbbc29b1726d432502c02 = $(`<div id="html_d4876f36245bbbc29b1726d432502c02" style="width: 100.0%; height: 100.0%;">Gero | Rating: 3.3</div>`)[0];
+                popup_9615385d726e8f28eccb16546b2ccf3f.setContent(html_d4876f36245bbbc29b1726d432502c02);
+            
+        
+
+        marker_537e3f069d28b636ce256c7057951eeb.bindPopup(popup_9615385d726e8f28eccb16546b2ccf3f)
+        ;
+
+        
+    
+    
+            var marker_b78d2f8da6321872759b8554275e142d = L.marker(
+                [-15.79753056, -47.92102778],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_976b35bc6c73f62d80e836d102861039 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d5db6fdf6fa08b9f54e93b5e0349d9f = $(`<div id="html_4d5db6fdf6fa08b9f54e93b5e0349d9f" style="width: 100.0%; height: 100.0%;">Brazilian American Burgers | Rating: 3.6</div>`)[0];
+                popup_976b35bc6c73f62d80e836d102861039.setContent(html_4d5db6fdf6fa08b9f54e93b5e0349d9f);
+            
+        
+
+        marker_b78d2f8da6321872759b8554275e142d.bindPopup(popup_976b35bc6c73f62d80e836d102861039)
+        ;
+
+        
+    
+    
+            var marker_5cbfbac62b36235f17e681f75754e898 = L.marker(
+                [-23.0115, -43.377],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_40bc7db41c53cae50159c5eb5e80f40d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2ae53977f63789891afb7b60b39739bb = $(`<div id="html_2ae53977f63789891afb7b60b39739bb" style="width: 100.0%; height: 100.0%;">Pesqueiro Eco Gourmet | Rating: 4.0</div>`)[0];
+                popup_40bc7db41c53cae50159c5eb5e80f40d.setContent(html_2ae53977f63789891afb7b60b39739bb);
+            
+        
+
+        marker_5cbfbac62b36235f17e681f75754e898.bindPopup(popup_40bc7db41c53cae50159c5eb5e80f40d)
+        ;
+
+        
+    
+    
+            var marker_fdf0bc09fe724b89c1c95255640ad518 = L.marker(
+                [-22.905293, -43.178826],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_4caa341918fbd075375d241d7221dd19 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_678deb5392bb5df3afdb4cb2719e83f9 = $(`<div id="html_678deb5392bb5df3afdb4cb2719e83f9" style="width: 100.0%; height: 100.0%;">Confeitaria Colombo | Rating: 4.8</div>`)[0];
+                popup_4caa341918fbd075375d241d7221dd19.setContent(html_678deb5392bb5df3afdb4cb2719e83f9);
+            
+        
+
+        marker_fdf0bc09fe724b89c1c95255640ad518.bindPopup(popup_4caa341918fbd075375d241d7221dd19)
+        ;
+
+        
+    
+    
+            var marker_0671f16372397947cb3234c7a91eede6 = L.marker(
+                [-22.97207222, -43.18669167],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_0d7706c48a6f3945e923cc52580dbceb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12ddd7f5605ff80cc999229dca0e1b90 = $(`<div id="html_12ddd7f5605ff80cc999229dca0e1b90" style="width: 100.0%; height: 100.0%;">Bibi | Rating: 4.7</div>`)[0];
+                popup_0d7706c48a6f3945e923cc52580dbceb.setContent(html_12ddd7f5605ff80cc999229dca0e1b90);
+            
+        
+
+        marker_0671f16372397947cb3234c7a91eede6.bindPopup(popup_0d7706c48a6f3945e923cc52580dbceb)
+        ;
+
+        
+    
+    
+            var marker_bd1e55e815eaff9cde80889369a83050 = L.marker(
+                [-22.96216667, -43.17583333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_f226c1d0224c7dd0e7adaa5954cb52d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a09ea38eafd6ffec999bc8e5bde67cf = $(`<div id="html_4a09ea38eafd6ffec999bc8e5bde67cf" style="width: 100.0%; height: 100.0%;">Cervantes | Rating: 4.5</div>`)[0];
+                popup_f226c1d0224c7dd0e7adaa5954cb52d1.setContent(html_4a09ea38eafd6ffec999bc8e5bde67cf);
+            
+        
+
+        marker_bd1e55e815eaff9cde80889369a83050.bindPopup(popup_f226c1d0224c7dd0e7adaa5954cb52d1)
+        ;
+
+        
+    
+    
+            var marker_1cba0262414a45d0cc533bc4b58d149e = L.marker(
+                [-22.96516667, -43.176],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_a19fc5070d3a670a09871e467b0533d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b8d778cc1f0c3cde228275595df5d4dc = $(`<div id="html_b8d778cc1f0c3cde228275595df5d4dc" style="width: 100.0%; height: 100.0%;">Amir | Rating: 4.2</div>`)[0];
+                popup_a19fc5070d3a670a09871e467b0533d9.setContent(html_b8d778cc1f0c3cde228275595df5d4dc);
+            
+        
+
+        marker_1cba0262414a45d0cc533bc4b58d149e.bindPopup(popup_a19fc5070d3a670a09871e467b0533d9)
+        ;
+
+        
+    
+    
+            var marker_20c1e47c2792246a8b5d12cf98efd092 = L.marker(
+                [-22.98683333, -43.191],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_c787e73feaba3f3004231f730d2910c0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c2d5be339e31259f915c0cf55156740 = $(`<div id="html_5c2d5be339e31259f915c0cf55156740" style="width: 100.0%; height: 100.0%;">TT Burger | Rating: 4.8</div>`)[0];
+                popup_c787e73feaba3f3004231f730d2910c0.setContent(html_5c2d5be339e31259f915c0cf55156740);
+            
+        
+
+        marker_20c1e47c2792246a8b5d12cf98efd092.bindPopup(popup_c787e73feaba3f3004231f730d2910c0)
+        ;
+
+        
+    
+    
+            var marker_572a15d984d9171b828b8d5823435ac5 = L.marker(
+                [-22.973507, -43.227042],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_2bfeef2b93ba8a95b423fe31ce8c4ad6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_356a031539deb46ff47a73aecc9f77d6 = $(`<div id="html_356a031539deb46ff47a73aecc9f77d6" style="width: 100.0%; height: 100.0%;">Braseiro da G��vea | Rating: 4.9</div>`)[0];
+                popup_2bfeef2b93ba8a95b423fe31ce8c4ad6.setContent(html_356a031539deb46ff47a73aecc9f77d6);
+            
+        
+
+        marker_572a15d984d9171b828b8d5823435ac5.bindPopup(popup_2bfeef2b93ba8a95b423fe31ce8c4ad6)
+        ;
+
+        
+    
+    
+            var marker_4222bdee250534101d99ddcdf88ee8cd = L.marker(
+                [-22.98520833, -43.211425],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_8d92bbfcd31b03f29fc93fd553cfe58a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_df995f82038f557aa1d1b76889150954 = $(`<div id="html_df995f82038f557aa1d1b76889150954" style="width: 100.0%; height: 100.0%;">Balada Mix | Rating: 4.6</div>`)[0];
+                popup_8d92bbfcd31b03f29fc93fd553cfe58a.setContent(html_df995f82038f557aa1d1b76889150954);
+            
+        
+
+        marker_4222bdee250534101d99ddcdf88ee8cd.bindPopup(popup_8d92bbfcd31b03f29fc93fd553cfe58a)
+        ;
+
+        
+    
+    
+            var marker_dd4c977a122e566d72a314a428edb425 = L.marker(
+                [-22.98533333, -43.203],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_f3b89aefb88fe867870eeee3724610e0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5eaf3451d245862b83471f7aa8c23afd = $(`<div id="html_5eaf3451d245862b83471f7aa8c23afd" style="width: 100.0%; height: 100.0%;">Garota de Ipanema | Rating: 4.9</div>`)[0];
+                popup_f3b89aefb88fe867870eeee3724610e0.setContent(html_5eaf3451d245862b83471f7aa8c23afd);
+            
+        
+
+        marker_dd4c977a122e566d72a314a428edb425.bindPopup(popup_f3b89aefb88fe867870eeee3724610e0)
+        ;
+
+        
+    
+    
+            var marker_cd0db70d44912f37c82f3cd5fe79056b = L.marker(
+                [-22.98531944, -43.20520833],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_4e2fdb87b89e69428b084c9c567f2163 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8481ddf20f083289d2e013212c1dab2 = $(`<div id="html_e8481ddf20f083289d2e013212c1dab2" style="width: 100.0%; height: 100.0%;">Zaz�� Bistr�� Tropical | Rating: 4.6</div>`)[0];
+                popup_4e2fdb87b89e69428b084c9c567f2163.setContent(html_e8481ddf20f083289d2e013212c1dab2);
+            
+        
+
+        marker_cd0db70d44912f37c82f3cd5fe79056b.bindPopup(popup_4e2fdb87b89e69428b084c9c567f2163)
+        ;
+
+        
+    
+    
+            var marker_8c05385c30d14afa73f2f783ef9bf17e = L.marker(
+                [-22.966647, -43.219563],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_c2554955170b835160686ffa699800cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4aa8d6d68aaf518bbcd4826519287a84 = $(`<div id="html_4aa8d6d68aaf518bbcd4826519287a84" style="width: 100.0%; height: 100.0%;">Fil�� de Ouro | Rating: 4.3</div>`)[0];
+                popup_c2554955170b835160686ffa699800cf.setContent(html_4aa8d6d68aaf518bbcd4826519287a84);
+            
+        
+
+        marker_8c05385c30d14afa73f2f783ef9bf17e.bindPopup(popup_c2554955170b835160686ffa699800cf)
+        ;
+
+        
+    
+    
+            var marker_e42cd1f82463418a546cd150d46954e5 = L.marker(
+                [-22.99991111, -43.34879167],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ccff8ff1dc5ca2824e3eb210c04d3c23 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_072e04d787d147517b8e4d52c28b77da = $(`<div id="html_072e04d787d147517b8e4d52c28b77da" style="width: 100.0%; height: 100.0%;">D.O.C Ristorante | Rating: 4.0</div>`)[0];
+                popup_ccff8ff1dc5ca2824e3eb210c04d3c23.setContent(html_072e04d787d147517b8e4d52c28b77da);
+            
+        
+
+        marker_e42cd1f82463418a546cd150d46954e5.bindPopup(popup_ccff8ff1dc5ca2824e3eb210c04d3c23)
+        ;
+
+        
+    
+    
+            var marker_17a667b3d71f4a7774b8ea6ef549b37d = L.marker(
+                [-22.98416667, -43.227],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_6712e1c263e0f2ccca002dbf7680a128 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c894e6c43238ff05f24b0da5794c9024 = $(`<div id="html_c894e6c43238ff05f24b0da5794c9024" style="width: 100.0%; height: 100.0%;">Sushi Leblon | Rating: 4.6</div>`)[0];
+                popup_6712e1c263e0f2ccca002dbf7680a128.setContent(html_c894e6c43238ff05f24b0da5794c9024);
+            
+        
+
+        marker_17a667b3d71f4a7774b8ea6ef549b37d.bindPopup(popup_6712e1c263e0f2ccca002dbf7680a128)
+        ;
+
+        
+    
+    
+            var marker_55dc23c55a1139876be90ab8ae5c1713 = L.marker(
+                [-22.98516667, -43.22566667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_682c9c4487441f7f50fbbf46c65a8432 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c98fcbb6106c47e34866519d839cd4c4 = $(`<div id="html_c98fcbb6106c47e34866519d839cd4c4" style="width: 100.0%; height: 100.0%;">Talho Capixaba | Rating: 4.4</div>`)[0];
+                popup_682c9c4487441f7f50fbbf46c65a8432.setContent(html_c98fcbb6106c47e34866519d839cd4c4);
+            
+        
+
+        marker_55dc23c55a1139876be90ab8ae5c1713.bindPopup(popup_682c9c4487441f7f50fbbf46c65a8432)
+        ;
+
+        
+    
+    
+            var marker_7a2d7791b6df45c99f909c463aa8c73e = L.marker(
+                [-22.963925, -43.17279167],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_0cb24cb4f9e68b401419d51a22b8aa3b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b9533816f1832dc9c5801b50c7e27e96 = $(`<div id="html_b9533816f1832dc9c5801b50c7e27e96" style="width: 100.0%; height: 100.0%;">Leme Light | Rating: 4.2</div>`)[0];
+                popup_0cb24cb4f9e68b401419d51a22b8aa3b.setContent(html_b9533816f1832dc9c5801b50c7e27e96);
+            
+        
+
+        marker_7a2d7791b6df45c99f909c463aa8c73e.bindPopup(popup_0cb24cb4f9e68b401419d51a22b8aa3b)
+        ;
+
+        
+    
+    
+            var marker_7a24dab23e2e0bce6e461a60442517ab = L.marker(
+                [-22.96337222, -43.17126389],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_56ff8e649d72b2dfd1a821bc899350c3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d5e1aedb37f1e128a755bb2d77569397 = $(`<div id="html_d5e1aedb37f1e128a755bb2d77569397" style="width: 100.0%; height: 100.0%;">Shirley | Rating: 4.2</div>`)[0];
+                popup_56ff8e649d72b2dfd1a821bc899350c3.setContent(html_d5e1aedb37f1e128a755bb2d77569397);
+            
+        
+
+        marker_7a24dab23e2e0bce6e461a60442517ab.bindPopup(popup_56ff8e649d72b2dfd1a821bc899350c3)
+        ;
+
+        
+    
+    
+            var marker_4617c245d0812c85bbd8ea71e58ec080 = L.marker(
+                [-22.870413, -43.341164],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_cf0d1c971c03733dcbbae7f0ce95d602 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6ce63bcfb8916e77d164d0457eddc8f3 = $(`<div id="html_6ce63bcfb8916e77d164d0457eddc8f3" style="width: 100.0%; height: 100.0%;">Quiosque Chopp Brahma | Rating: 0.0</div>`)[0];
+                popup_cf0d1c971c03733dcbbae7f0ce95d602.setContent(html_6ce63bcfb8916e77d164d0457eddc8f3);
+            
+        
+
+        marker_4617c245d0812c85bbd8ea71e58ec080.bindPopup(popup_cf0d1c971c03733dcbbae7f0ce95d602)
+        ;
+
+        
+    
+    
+            var marker_6856d60e6089461d7b9ccd12d5cf695e = L.marker(
+                [-22.92481389, -43.18736944],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_9468919df3a66eddf496a5457822acbc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_add7bf81d61ec32881bbf598fc43ab50 = $(`<div id="html_add7bf81d61ec32881bbf598fc43ab50" style="width: 100.0%; height: 100.0%;">Apraz�_vel | Rating: 4.7</div>`)[0];
+                popup_9468919df3a66eddf496a5457822acbc.setContent(html_add7bf81d61ec32881bbf598fc43ab50);
+            
+        
+
+        marker_6856d60e6089461d7b9ccd12d5cf695e.bindPopup(popup_9468919df3a66eddf496a5457822acbc)
+        ;
+
+        
+    
+    
+            var marker_e788e9dd2a6336f0c5829be353146079 = L.marker(
+                [-22.91370833, -43.21551111],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_bad5e1d40760561d29bbaa43ee73c4c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53d2d1e75c0c3aed0450bb371d087bb8 = $(`<div id="html_53d2d1e75c0c3aed0450bb371d087bb8" style="width: 100.0%; height: 100.0%;">Aconchego Carioca | Rating: 4.6</div>`)[0];
+                popup_bad5e1d40760561d29bbaa43ee73c4c1.setContent(html_53d2d1e75c0c3aed0450bb371d087bb8);
+            
+        
+
+        marker_e788e9dd2a6336f0c5829be353146079.bindPopup(popup_bad5e1d40760561d29bbaa43ee73c4c1)
+        ;
+
+        
+    
+    
+            var marker_fbced145a04cfda60cd8e1cdf566b4cf = L.marker(
+                [-22.94783333, -43.16266667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_b06de3759c4e706d4e7a85d1cbd92a05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_508db0f52a940d9eb91f877ffd7721b8 = $(`<div id="html_508db0f52a940d9eb91f877ffd7721b8" style="width: 100.0%; height: 100.0%;">Garota de Ipanema | Rating: 4.3</div>`)[0];
+                popup_b06de3759c4e706d4e7a85d1cbd92a05.setContent(html_508db0f52a940d9eb91f877ffd7721b8);
+            
+        
+
+        marker_fbced145a04cfda60cd8e1cdf566b4cf.bindPopup(popup_b06de3759c4e706d4e7a85d1cbd92a05)
+        ;
+
+        
+    
+    
+            var marker_150e7a40c5612e43b9e70ab376bee0b2 = L.marker(
+                [-23.55066667, -46.64516667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ec20b5f18a316255c4b19456f0806bde = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2edf7c437271d57aab5c2a5d2d18facb = $(`<div id="html_2edf7c437271d57aab5c2a5d2d18facb" style="width: 100.0%; height: 100.0%;">Cantina Famiglia Mancini | Rating: 4.5</div>`)[0];
+                popup_ec20b5f18a316255c4b19456f0806bde.setContent(html_2edf7c437271d57aab5c2a5d2d18facb);
+            
+        
+
+        marker_150e7a40c5612e43b9e70ab376bee0b2.bindPopup(popup_ec20b5f18a316255c4b19456f0806bde)
+        ;
+
+        
+    
+    
+            var marker_e658e25b9376d0979bb2519e1122f152 = L.marker(
+                [-23.559, -46.64633333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_bb1483a83dc379d3caef75f6fed5872b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e225ecca7305cb1eae7fee4b8c4137d5 = $(`<div id="html_e225ecca7305cb1eae7fee4b8c4137d5" style="width: 100.0%; height: 100.0%;">Templo da Carne - Marcos Bassi | Rating: 4.4</div>`)[0];
+                popup_bb1483a83dc379d3caef75f6fed5872b.setContent(html_e225ecca7305cb1eae7fee4b8c4137d5);
+            
+        
+
+        marker_e658e25b9376d0979bb2519e1122f152.bindPopup(popup_bb1483a83dc379d3caef75f6fed5872b)
+        ;
+
+        
+    
+    
+            var marker_de1bac984122575df612ce1d53b72f53 = L.marker(
+                [-23.55616667, -46.65866667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_28e18804a71a76dc8a97b24401da1fec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd66e6e26ee3fb082e3b041bff58429a = $(`<div id="html_cd66e6e26ee3fb082e3b041bff58429a" style="width: 100.0%; height: 100.0%;">Gopala Hari | Rating: 3.1</div>`)[0];
+                popup_28e18804a71a76dc8a97b24401da1fec.setContent(html_cd66e6e26ee3fb082e3b041bff58429a);
+            
+        
+
+        marker_de1bac984122575df612ce1d53b72f53.bindPopup(popup_28e18804a71a76dc8a97b24401da1fec)
+        ;
+
+        
+    
+    
+            var marker_4583ea96038b6a21e8ed405b5e770fba = L.marker(
+                [-23.55671, -46.657523],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_b1257067772055b93ebfe3452fb9bbca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d1b3799132a4a486b50333fd2402b727 = $(`<div id="html_d1b3799132a4a486b50333fd2402b727" style="width: 100.0%; height: 100.0%;">Jiquitaia | Rating: 4.1</div>`)[0];
+                popup_b1257067772055b93ebfe3452fb9bbca.setContent(html_d1b3799132a4a486b50333fd2402b727);
+            
+        
+
+        marker_4583ea96038b6a21e8ed405b5e770fba.bindPopup(popup_b1257067772055b93ebfe3452fb9bbca)
+        ;
+
+        
+    
+    
+            var marker_7549d9a042e1a5cf2954ea462f7543f9 = L.marker(
+                [-23.581688, -46.666851],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_78cb8e0cd2a3efdb38a4ca65d808644e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_82f2ec5efc965998ea308ee8b70dedc3 = $(`<div id="html_82f2ec5efc965998ea308ee8b70dedc3" style="width: 100.0%; height: 100.0%;">Skye - Hotel Unique | Rating: 4.8</div>`)[0];
+                popup_78cb8e0cd2a3efdb38a4ca65d808644e.setContent(html_82f2ec5efc965998ea308ee8b70dedc3);
+            
+        
+
+        marker_7549d9a042e1a5cf2954ea462f7543f9.bindPopup(popup_78cb8e0cd2a3efdb38a4ca65d808644e)
+        ;
+
+        
+    
+    
+            var marker_f870c1dae99b6194fa922698fe929c67 = L.marker(
+                [-23.582135, -46.67511],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_2b4b16fbe13eaaa6fd33a7d12efa72c2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a8f5bce96322ffba13da9aa26f40f243 = $(`<div id="html_a8f5bce96322ffba13da9aa26f40f243" style="width: 100.0%; height: 100.0%;">Les 3 Brasseurs | Rating: 4.6</div>`)[0];
+                popup_2b4b16fbe13eaaa6fd33a7d12efa72c2.setContent(html_a8f5bce96322ffba13da9aa26f40f243);
+            
+        
+
+        marker_f870c1dae99b6194fa922698fe929c67.bindPopup(popup_2b4b16fbe13eaaa6fd33a7d12efa72c2)
+        ;
+
+        
+    
+    
+            var marker_82978ca128ec710c9e1645a564388403 = L.marker(
+                [-23.585324, -46.683888],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_6f8bd4f71baf6205e4bb5ba70114555a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f009d8ab9078f4d8f466424d4a8e71c6 = $(`<div id="html_f009d8ab9078f4d8f466424d4a8e71c6" style="width: 100.0%; height: 100.0%;">Red Steak & Burger | Rating: 3.9</div>`)[0];
+                popup_6f8bd4f71baf6205e4bb5ba70114555a.setContent(html_f009d8ab9078f4d8f466424d4a8e71c6);
+            
+        
+
+        marker_82978ca128ec710c9e1645a564388403.bindPopup(popup_6f8bd4f71baf6205e4bb5ba70114555a)
+        ;
+
+        
+    
+    
+            var marker_21a1cbbaa41fae1fc1dfcb0351842dc9 = L.marker(
+                [-23.581, -46.67566667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_db3be5e0fb74c76e344efb6ad068c003 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4bfd30bb62acd61edb185e3551a475ef = $(`<div id="html_4bfd30bb62acd61edb185e3551a475ef" style="width: 100.0%; height: 100.0%;">Cantinho da Gula | Rating: 0.0</div>`)[0];
+                popup_db3be5e0fb74c76e344efb6ad068c003.setContent(html_4bfd30bb62acd61edb185e3551a475ef);
+            
+        
+
+        marker_21a1cbbaa41fae1fc1dfcb0351842dc9.bindPopup(popup_db3be5e0fb74c76e344efb6ad068c003)
+        ;
+
+        
+    
+    
+            var marker_845dee05c1baeb867377dc51ce7b95de = L.marker(
+                [-23.561568, -46.666041],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_d5036c082039129f623f86dc8eef6673 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ee071412d976077c4e9ce50d7de0f359 = $(`<div id="html_ee071412d976077c4e9ce50d7de0f359" style="width: 100.0%; height: 100.0%;">Paris 6 Classique | Rating: 3.4</div>`)[0];
+                popup_d5036c082039129f623f86dc8eef6673.setContent(html_ee071412d976077c4e9ce50d7de0f359);
+            
+        
+
+        marker_845dee05c1baeb867377dc51ce7b95de.bindPopup(popup_d5036c082039129f623f86dc8eef6673)
+        ;
+
+        
+    
+    
+            var marker_ffafc87b30ec1341ab04dc920eff0fcb = L.marker(
+                [-23.571638, -46.657418],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_17014edb640a1eaabdeef84bd0560e99 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e85185680c0bc13d12e532f8cc1b9518 = $(`<div id="html_e85185680c0bc13d12e532f8cc1b9518" style="width: 100.0%; height: 100.0%;">Kawa Sushi | Rating: 3.5</div>`)[0];
+                popup_17014edb640a1eaabdeef84bd0560e99.setContent(html_e85185680c0bc13d12e532f8cc1b9518);
+            
+        
+
+        marker_ffafc87b30ec1341ab04dc920eff0fcb.bindPopup(popup_17014edb640a1eaabdeef84bd0560e99)
+        ;
+
+        
+    
+    
+            var marker_d1f64b61c8a2da6942323f355c1f4447 = L.marker(
+                [-23.5655, -46.66983333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_c338bf4b62a540902ecee63552c15445 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12fbd4028c119299e2d30260ad0d996b = $(`<div id="html_12fbd4028c119299e2d30260ad0d996b" style="width: 100.0%; height: 100.0%;">A Figueira Rubaiyat | Rating: 4.3</div>`)[0];
+                popup_c338bf4b62a540902ecee63552c15445.setContent(html_12fbd4028c119299e2d30260ad0d996b);
+            
+        
+
+        marker_d1f64b61c8a2da6942323f355c1f4447.bindPopup(popup_c338bf4b62a540902ecee63552c15445)
+        ;
+
+        
+    
+    
+            var marker_6a47bf58786b1e4d18991e58692421b9 = L.marker(
+                [-23.59233333, -46.67133333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_28db72ba6bbc289d7ef7d7319724adfc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c17440fb9fb975f020f7a33f11893cc6 = $(`<div id="html_c17440fb9fb975f020f7a33f11893cc6" style="width: 100.0%; height: 100.0%;">Kinoshita | Rating: 3.9</div>`)[0];
+                popup_28db72ba6bbc289d7ef7d7319724adfc.setContent(html_c17440fb9fb975f020f7a33f11893cc6);
+            
+        
+
+        marker_6a47bf58786b1e4d18991e58692421b9.bindPopup(popup_28db72ba6bbc289d7ef7d7319724adfc)
+        ;
+
+        
+    
+    
+            var marker_413938be0d5ea0b4aab697f1ec2d3269 = L.marker(
+                [-23.56483333, -46.68133333],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_414ad6f1bf3d06afff8d45806bf7574d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5065788461cf239848ce99bb428f2ae4 = $(`<div id="html_5065788461cf239848ce99bb428f2ae4" style="width: 100.0%; height: 100.0%;">Meats | Rating: 4.3</div>`)[0];
+                popup_414ad6f1bf3d06afff8d45806bf7574d.setContent(html_5065788461cf239848ce99bb428f2ae4);
+            
+        
+
+        marker_413938be0d5ea0b4aab697f1ec2d3269.bindPopup(popup_414ad6f1bf3d06afff8d45806bf7574d)
+        ;
+
+        
+    
+    
+            var marker_927119d5064f702324e82a75c2dd1565 = L.marker(
+                [-23.54664167, -46.64159444],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_3ee9b2511e1564da45f0d24658755c05 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3173fc9376f599ea0885dc26d4cccdbb = $(`<div id="html_3173fc9376f599ea0885dc26d4cccdbb" style="width: 100.0%; height: 100.0%;">Paribar | Rating: 4.3</div>`)[0];
+                popup_3ee9b2511e1564da45f0d24658755c05.setContent(html_3173fc9376f599ea0885dc26d4cccdbb);
+            
+        
+
+        marker_927119d5064f702324e82a75c2dd1565.bindPopup(popup_3ee9b2511e1564da45f0d24658755c05)
+        ;
+
+        
+    
+    
+            var marker_3ce1759857b473949ba7980875fbd460 = L.marker(
+                [-23.545163, -46.643425],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_f5d7e4f588471a5664d04799b23e1278 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9ec02dfd6312e65e9075c11ac16a71e7 = $(`<div id="html_9ec02dfd6312e65e9075c11ac16a71e7" style="width: 100.0%; height: 100.0%;">Terra�_o It��lia | Rating: 4.4</div>`)[0];
+                popup_f5d7e4f588471a5664d04799b23e1278.setContent(html_9ec02dfd6312e65e9075c11ac16a71e7);
+            
+        
+
+        marker_3ce1759857b473949ba7980875fbd460.bindPopup(popup_f5d7e4f588471a5664d04799b23e1278)
+        ;
+
+        
+    
+    
+            var marker_aa58eed6f306ef5ff2c077b3b3f8032f = L.marker(
+                [-23.5995, -46.63716667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e39005213126b62268c8886d47cd0349 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f370cde1148606f1a6a05d378e4c49b2 = $(`<div id="html_f370cde1148606f1a6a05d378e4c49b2" style="width: 100.0%; height: 100.0%;">Divino Fog��o | Rating: 0.0</div>`)[0];
+                popup_e39005213126b62268c8886d47cd0349.setContent(html_f370cde1148606f1a6a05d378e4c49b2);
+            
+        
+
+        marker_aa58eed6f306ef5ff2c077b3b3f8032f.bindPopup(popup_e39005213126b62268c8886d47cd0349)
+        ;
+
+        
+    
+    
+            var marker_219ab32a0a11820f881821f9a26b0ebb = L.marker(
+                [-23.622925, -46.698574],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_038d7ab37b464c4e0acbe3bb713e7c51 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_236cf781cbc325b4f0a673c1325f597b = $(`<div id="html_236cf781cbc325b4f0a673c1325f597b" style="width: 100.0%; height: 100.0%;">Super Grill | Rating: 0.0</div>`)[0];
+                popup_038d7ab37b464c4e0acbe3bb713e7c51.setContent(html_236cf781cbc325b4f0a673c1325f597b);
+            
+        
+
+        marker_219ab32a0a11820f881821f9a26b0ebb.bindPopup(popup_038d7ab37b464c4e0acbe3bb713e7c51)
+        ;
+
+        
+    
+    
+            var marker_bcefb1d71f3615f7e8ef3a72f9dbb182 = L.marker(
+                [-23.486535, -46.581672],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_055183bd2f22816dcd23bdc605c78817 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0aad3646aef05886b0b4646c749dff4c = $(`<div id="html_0aad3646aef05886b0b4646c749dff4c" style="width: 100.0%; height: 100.0%;">Esquina Mocot�_ | Rating: 4.4</div>`)[0];
+                popup_055183bd2f22816dcd23bdc605c78817.setContent(html_0aad3646aef05886b0b4646c749dff4c);
+            
+        
+
+        marker_bcefb1d71f3615f7e8ef3a72f9dbb182.bindPopup(popup_055183bd2f22816dcd23bdc605c78817)
+        ;
+
+        
+    
+    
+            var marker_c6a24f82089d959e494d796a08a98fc4 = L.marker(
+                [-23.58516667, -46.63566667],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ed53cdbb43396e62d6cba136bae91a7e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4a8c52103e21bfd09e5074bef6f49fa6 = $(`<div id="html_4a8c52103e21bfd09e5074bef6f49fa6" style="width: 100.0%; height: 100.0%;">Veloso | Rating: 4.6</div>`)[0];
+                popup_ed53cdbb43396e62d6cba136bae91a7e.setContent(html_4a8c52103e21bfd09e5074bef6f49fa6);
+            
+        
+
+        marker_c6a24f82089d959e494d796a08a98fc4.bindPopup(popup_ed53cdbb43396e62d6cba136bae91a7e)
+        ;
+
+        
+    
+    
+            var marker_bc4edf32d9d65724ea014d3a6876a6d1 = L.marker(
+                [-23.609207, -46.746958],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_1806fcc022d660bb214cc59cc2617a08 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_30b3a26734e0d6dfda174fa34c2a7418 = $(`<div id="html_30b3a26734e0d6dfda174fa34c2a7418" style="width: 100.0%; height: 100.0%;">Sainte Marie Gastronomia | Rating: 4.1</div>`)[0];
+                popup_1806fcc022d660bb214cc59cc2617a08.setContent(html_30b3a26734e0d6dfda174fa34c2a7418);
+            
+        
+
+        marker_bc4edf32d9d65724ea014d3a6876a6d1.bindPopup(popup_1806fcc022d660bb214cc59cc2617a08)
+        ;
+
+        
+    
+    
+            var marker_4231e5e4de09daa5c511ebf3e99468eb = L.marker(
+                [31.610387, -84.221535],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_13b0c13eca1a949366f26e789d5def3a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_382383d9b143c968973ada9239f9c776 = $(`<div id="html_382383d9b143c968973ada9239f9c776" style="width: 100.0%; height: 100.0%;">Austin's BBQ and Oyster Bar | Rating: 3.3</div>`)[0];
+                popup_13b0c13eca1a949366f26e789d5def3a.setContent(html_382383d9b143c968973ada9239f9c776);
+            
+        
+
+        marker_4231e5e4de09daa5c511ebf3e99468eb.bindPopup(popup_13b0c13eca1a949366f26e789d5def3a)
+        ;
+
+        
+    
+    
+            var marker_172b02ad93ae5ffd5db769a206295677 = L.marker(
+                [31.608743, -84.207095],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_35039d649f7b4a6ce0009898a9f7ab55 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5fb8ec57eab979da56caeedb6c314e6b = $(`<div id="html_5fb8ec57eab979da56caeedb6c314e6b" style="width: 100.0%; height: 100.0%;">BJ's Country Buffet | Rating: 3.3</div>`)[0];
+                popup_35039d649f7b4a6ce0009898a9f7ab55.setContent(html_5fb8ec57eab979da56caeedb6c314e6b);
+            
+        
+
+        marker_172b02ad93ae5ffd5db769a206295677.bindPopup(popup_35039d649f7b4a6ce0009898a9f7ab55)
+        ;
+
+        
+    
+    
+            var marker_1b302d0c8780a20baef43957397f53aa = L.marker(
+                [31.5772, -84.154],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_eec474db902f69dc4968e596e3eae968 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_514d2c02ce54b08b1689622a50102f56 = $(`<div id="html_514d2c02ce54b08b1689622a50102f56" style="width: 100.0%; height: 100.0%;">Cookie Shoppe | Rating: 3.4</div>`)[0];
+                popup_eec474db902f69dc4968e596e3eae968.setContent(html_514d2c02ce54b08b1689622a50102f56);
+            
+        
+
+        marker_1b302d0c8780a20baef43957397f53aa.bindPopup(popup_eec474db902f69dc4968e596e3eae968)
+        ;
+
+        
+    
+    
+            var marker_cd5f64daccb865074cb27d0dbcbd21b7 = L.marker(
+                [31.6158, -84.2194],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e476477738071ffd86c7704bbaef4351 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4793072f000bcca8c7b21f5436bbf17 = $(`<div id="html_d4793072f000bcca8c7b21f5436bbf17" style="width: 100.0%; height: 100.0%;">El Vaquero Mexican Restaurant | Rating: 3.4</div>`)[0];
+                popup_e476477738071ffd86c7704bbaef4351.setContent(html_d4793072f000bcca8c7b21f5436bbf17);
+            
+        
+
+        marker_cd5f64daccb865074cb27d0dbcbd21b7.bindPopup(popup_e476477738071ffd86c7704bbaef4351)
+        ;
+
+        
+    
+    
+            var marker_0057d403e991cc893d101b0bc2cea11f = L.marker(
+                [31.622412, -84.206944],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_a6ce80c2c4d49576688c59784c372d7c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9efe2c3b051c57c212da7114586fecce = $(`<div id="html_9efe2c3b051c57c212da7114586fecce" style="width: 100.0%; height: 100.0%;">Elements Coffee Co - Northwest | Rating: 3.4</div>`)[0];
+                popup_a6ce80c2c4d49576688c59784c372d7c.setContent(html_9efe2c3b051c57c212da7114586fecce);
+            
+        
+
+        marker_0057d403e991cc893d101b0bc2cea11f.bindPopup(popup_a6ce80c2c4d49576688c59784c372d7c)
+        ;
+
+        
+    
+    
+            var marker_7c0d94ac8db813f5c4d66fb5e9ac3479 = L.marker(
+                [31.5882, -84.1759],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_e162ac2e8276160d2f130b9bb8b45d42 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4cfec66d24e9b414c9bf2b02a93cbceb = $(`<div id="html_4cfec66d24e9b414c9bf2b02a93cbceb" style="width: 100.0%; height: 100.0%;">Pearly's Famous Country Cookng | Rating: 3.4</div>`)[0];
+                popup_e162ac2e8276160d2f130b9bb8b45d42.setContent(html_4cfec66d24e9b414c9bf2b02a93cbceb);
+            
+        
+
+        marker_7c0d94ac8db813f5c4d66fb5e9ac3479.bindPopup(popup_e162ac2e8276160d2f130b9bb8b45d42)
+        ;
+
+        
+    
+    
+            var marker_9c86947322475ac07280c270b2275f05 = L.marker(
+                [31.616, -84.2193],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_c8406f87bda2fc7fc25c6ab7fb58931a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f8cf49828df82743b8441e6ccf2cd3fc = $(`<div id="html_f8cf49828df82743b8441e6ccf2cd3fc" style="width: 100.0%; height: 100.0%;">Chick-fil-A | Rating: 3.5</div>`)[0];
+                popup_c8406f87bda2fc7fc25c6ab7fb58931a.setContent(html_f8cf49828df82743b8441e6ccf2cd3fc);
+            
+        
+
+        marker_9c86947322475ac07280c270b2275f05.bindPopup(popup_c8406f87bda2fc7fc25c6ab7fb58931a)
+        ;
+
+        
+    
+    
+            var marker_7835622c74dab6cd54b7788229cbb6b5 = L.marker(
+                [31.6155186, -84.2091458],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_f4fc9c4e82a4e47f5da5b54fde2a5b33 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bf920e772fe045da2ec8edd121fdc533 = $(`<div id="html_bf920e772fe045da2ec8edd121fdc533" style="width: 100.0%; height: 100.0%;">Guang Zhou Chinese Restaurant | Rating: 3.9</div>`)[0];
+                popup_f4fc9c4e82a4e47f5da5b54fde2a5b33.setContent(html_bf920e772fe045da2ec8edd121fdc533);
+            
+        
+
+        marker_7835622c74dab6cd54b7788229cbb6b5.bindPopup(popup_f4fc9c4e82a4e47f5da5b54fde2a5b33)
+        ;
+
+        
+    
+    
+            var marker_c0b79f0b321167e44cde39f0e043ad3d = L.marker(
+                [31.604905, -84.205718],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_78351a15557ba7057f7e902c3f2d4de3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_4d50c8b2d3bc8473e98cda6592529c89 = $(`<div id="html_4d50c8b2d3bc8473e98cda6592529c89" style="width: 100.0%; height: 100.0%;">Harvest Moon | Rating: 3.7</div>`)[0];
+                popup_78351a15557ba7057f7e902c3f2d4de3.setContent(html_4d50c8b2d3bc8473e98cda6592529c89);
+            
+        
+
+        marker_c0b79f0b321167e44cde39f0e043ad3d.bindPopup(popup_78351a15557ba7057f7e902c3f2d4de3)
+        ;
+
+        
+    
+    
+            var marker_971f0c2d087379c9c1e4e91783f4de6a = L.marker(
+                [31.612121, -84.223278],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ab6855ba6797c94985944f7d639a825e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f55e066da779caabebfdc8294f8080cb = $(`<div id="html_f55e066da779caabebfdc8294f8080cb" style="width: 100.0%; height: 100.0%;">Henry Campbell's Steakhouse | Rating: 3.5</div>`)[0];
+                popup_ab6855ba6797c94985944f7d639a825e.setContent(html_f55e066da779caabebfdc8294f8080cb);
+            
+        
+
+        marker_971f0c2d087379c9c1e4e91783f4de6a.bindPopup(popup_ab6855ba6797c94985944f7d639a825e)
+        ;
+
+        
+    
+    
+            var marker_5af3e761a2c5c98f4f073c1302913c75 = L.marker(
+                [31.6156, -84.2191],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_cb6ca8162fe9029d70d1fda66d54469f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d4217a95d5c7bd9d6939a45593e176da = $(`<div id="html_d4217a95d5c7bd9d6939a45593e176da" style="width: 100.0%; height: 100.0%;">Hong Kong Cafe | Rating: 3.6</div>`)[0];
+                popup_cb6ca8162fe9029d70d1fda66d54469f.setContent(html_d4217a95d5c7bd9d6939a45593e176da);
+            
+        
+
+        marker_5af3e761a2c5c98f4f073c1302913c75.bindPopup(popup_cb6ca8162fe9029d70d1fda66d54469f)
+        ;
+
+        
+    
+    
+            var marker_2e53877000581ac685fc75e44373f595 = L.marker(
+                [31.6104, -84.212],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_690a024fadc38f9d6e4dadf0af6ca866 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b59a51971ff1df0e4877454141ad6133 = $(`<div id="html_b59a51971ff1df0e4877454141ad6133" style="width: 100.0%; height: 100.0%;">House of China Restaurant II | Rating: 3.8</div>`)[0];
+                popup_690a024fadc38f9d6e4dadf0af6ca866.setContent(html_b59a51971ff1df0e4877454141ad6133);
+            
+        
+
+        marker_2e53877000581ac685fc75e44373f595.bindPopup(popup_690a024fadc38f9d6e4dadf0af6ca866)
+        ;
+
+        
+    
+    
+            var marker_e0811cf3d2df9e4258ff0caa5aee683f = L.marker(
+                [31.5751, -84.1534],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_ca129460cafbed8d65786ca22e784b8d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ed0f3fb053aa152bce893b121d6be018 = $(`<div id="html_ed0f3fb053aa152bce893b121d6be018" style="width: 100.0%; height: 100.0%;">Jimmie's Hot Dogs | Rating: 3.9</div>`)[0];
+                popup_ca129460cafbed8d65786ca22e784b8d.setContent(html_ed0f3fb053aa152bce893b121d6be018);
+            
+        
+
+        marker_e0811cf3d2df9e4258ff0caa5aee683f.bindPopup(popup_ca129460cafbed8d65786ca22e784b8d)
+        ;
+
+        
+    
+    
+            var marker_8cd22f8ddc7c3e723379865cdc248650 = L.marker(
+                [31.6077, -84.2228],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_dd205c85d616b5f2a8cce0f274a9fe07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fe088218a0b00c230058568aa40c868d = $(`<div id="html_fe088218a0b00c230058568aa40c868d" style="width: 100.0%; height: 100.0%;">Locos Grill & Pub | Rating: 3.5</div>`)[0];
+                popup_dd205c85d616b5f2a8cce0f274a9fe07.setContent(html_fe088218a0b00c230058568aa40c868d);
+            
+        
+
+        marker_8cd22f8ddc7c3e723379865cdc248650.bindPopup(popup_dd205c85d616b5f2a8cce0f274a9fe07)
+        ;
+
+        
+    
+    
+            var marker_a6c6ced56612e21473a15c44fcd41fe8 = L.marker(
+                [31.6185, -84.2229],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_c4bf16e1276d34a7cceeec6f73e214af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01f64d1ffd6bc80577bdea3e23a115fc = $(`<div id="html_01f64d1ffd6bc80577bdea3e23a115fc" style="width: 100.0%; height: 100.0%;">Longhorn Steakhouse | Rating: 3.5</div>`)[0];
+                popup_c4bf16e1276d34a7cceeec6f73e214af.setContent(html_01f64d1ffd6bc80577bdea3e23a115fc);
+            
+        
+
+        marker_a6c6ced56612e21473a15c44fcd41fe8.bindPopup(popup_c4bf16e1276d34a7cceeec6f73e214af)
+        ;
+
+        
+    
+    
+            var marker_8e67442bc204b48224be202df6df5cb5 = L.marker(
+                [31.6137, -84.2164],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_a2a108ba0681f03d7df50b79a0ec60ce = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebe30ea06d7e9d6b515b723374fe4c96 = $(`<div id="html_ebe30ea06d7e9d6b515b723374fe4c96" style="width: 100.0%; height: 100.0%;">Mikata Japanese Steakhouse | Rating: 3.6</div>`)[0];
+                popup_a2a108ba0681f03d7df50b79a0ec60ce.setContent(html_ebe30ea06d7e9d6b515b723374fe4c96);
+            
+        
+
+        marker_8e67442bc204b48224be202df6df5cb5.bindPopup(popup_a2a108ba0681f03d7df50b79a0ec60ce)
+        ;
+
+        
+    
+    
+            var marker_05c21a805bf50ccc177784aa8569ea2d = L.marker(
+                [31.6118, -84.2233],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_41cb9a994c48e7a102de789778a38552 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6629ef4743a190253422b58908df8ff2 = $(`<div id="html_6629ef4743a190253422b58908df8ff2" style="width: 100.0%; height: 100.0%;">Shogun Japanese Steak House | Rating: 3.5</div>`)[0];
+                popup_41cb9a994c48e7a102de789778a38552.setContent(html_6629ef4743a190253422b58908df8ff2);
+            
+        
+
+        marker_05c21a805bf50ccc177784aa8569ea2d.bindPopup(popup_41cb9a994c48e7a102de789778a38552)
+        ;
+
+        
+    
+    
+            var marker_82e2ae49db2929e9f9c815bdd0afe56e = L.marker(
+                [31.605882, -84.205025],
+                {
+}
+            ).addTo(map_70b88921746bd6ba7efa2c4a88d71295);
+        
+    
+        var popup_8c94265581974d1de677b7691925faae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2030d8a4a1b63211737ab89560d810f = $(`<div id="html_b2030d8a4a1b63211737ab89560d810f" style="width: 100.0%; height: 100.0%;">The Catch Seafood Room & Oyster Bar | Rating: 3.8</div>`)[0];
+                popup_8c94265581974d1de677b7691925faae.setContent(html_b2030d8a4a1b63211737ab89560d810f);
+            
+        
+
+        marker_82e2ae49db2929e9f9c815bdd0afe56e.bindPopup(popup_8c94265581974d1de677b7691925faae)
+        ;
+
+        
+    
+</script>
+</html>
